@@ -1,0 +1,15 @@
+Rahul Patil
+Email: rahul@example.com
+
+Education:
+B.Tech Information Technology
+
+Skills:
+HTML, CSS, JavaScript, React, Next.js, Git, Communication
+
+Projects:
+Portfolio Website
+E-commerce Frontend Dashboard
+
+Experience:
+Frontend Developer Intern for 3 months.

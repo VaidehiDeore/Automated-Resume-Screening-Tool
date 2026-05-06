@@ -1,0 +1,4 @@
+Rank,Candidate Name,Final Score,Decision,Skill Score,Similarity Score,Matched Skills,Missing Skills,Explanation
+1,Aditi Python Developer,76.21,Shortlisted,88.89,46.63,"fastapi, git, machine learning, numpy, pandas, python, rest api, sql",scikit-learn,Candidate matched 8 required skills. Missing skills: scikit-learn. Resume-JD similarity is 46.63%.
+2,Neha Data Analyst,46.37,Review,55.56,24.94,"machine learning, numpy, pandas, python, sql","fastapi, git, rest api, scikit-learn","Candidate matched 5 required skills. Missing skills: fastapi, git, rest api, scikit-learn. Resume-JD similarity is 24.94%."
+3,Rahul Frontend Developer,9.61,Not Suitable,11.11,6.12,git,"fastapi, machine learning, numpy, pandas, python, rest api, scikit-learn, sql","Candidate matched 1 required skills. Missing skills: fastapi, machine learning, numpy, pandas, python, rest api, scikit-learn, sql. Resume-JD similarity is 6.12%."

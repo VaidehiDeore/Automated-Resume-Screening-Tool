@@ -1,0 +1,16 @@
+Aditi Sharma
+Email: aditi@example.com
+
+Education:
+B.Tech Computer Engineering
+
+Skills:
+Python, SQL, FastAPI, Machine Learning, Pandas, NumPy, Scikit-learn, Git, REST API, Data Analysis
+
+Projects:
+Customer Churn Prediction System
+Resume Screening Tool
+Student Performance Prediction System
+
+Experience:
+Python Developer Intern for 6 months.

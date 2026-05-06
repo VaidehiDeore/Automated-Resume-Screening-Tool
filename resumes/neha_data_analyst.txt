@@ -1,0 +1,16 @@
+Neha Verma
+Email: neha@example.com
+
+Education:
+B.Tech Computer Engineering
+
+Skills:
+Python, SQL, Excel, Power BI, Pandas, NumPy, Data Analysis, Machine Learning
+
+Projects:
+Sales Dashboard
+Climate Trend Analyzer
+Retail Forecasting System
+
+Experience:
+Data Analyst Intern for 1 year.
